@@ -2649,12 +2649,7 @@ button:focus-visible,a:focus-visible { outline:3px solid #D9B46A; outline-offset
       if (targetSection) targetSection.classList.add('active');
       if (btn) {
         btn.classList.add('active');
-        btn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
       }
-      window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-      });
     }
 
     function openContactDetail(targetId) {
